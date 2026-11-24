@@ -1,0 +1,20 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "CyberShield X: démarrer", "type": "npm", "script": "dev", "problemMatcher": [] },
+    {
+      "label": "CyberShield X: vérifier et compiler",
+      "type": "npm",
+      "script": "verify",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": "$tsc"
+    },
+    {
+      "label": "CyberShield X: tests navigateur (Chrome)",
+      "type": "npm",
+      "script": "test:e2e",
+      "options": { "env": { "PLAYWRIGHT_CHANNEL": "chrome" } },
+      "problemMatcher": []
+    }
+  ]
+}
